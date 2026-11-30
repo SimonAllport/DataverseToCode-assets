@@ -9,30 +9,34 @@
   },
   {
     "title": "Dependencies ticked along",
-    "at": 28.8
+    "at": 29.1
   },
   {
     "title": "Untick to hold back; footer count of what is left",
-    "at": 40.4
+    "at": 40.8
+  },
+  {
+    "title": "A cloud flow that would be off after the push: Turn on or Leave off",
+    "at": 50.2
   },
   {
     "title": "Dev only (isDev)",
-    "at": 49.7
+    "at": 64
   },
   {
     "title": "Applied inside the solution and published",
-    "at": 75.7
+    "at": 92.2
   },
   {
     "title": "Partial-failure report",
-    "at": 105.8
+    "at": 125.4
   },
   {
     "title": "Custom APIs, cloud flows, environment variables in the plan",
-    "at": 130
+    "at": 150.1
   },
   {
     "title": "Items others changed, claimed or drafted start unticked",
-    "at": 147.1
+    "at": 167.7
   }
 ]

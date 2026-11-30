@@ -5,10 +5,26 @@
   },
   {
     "title": "Tables and lookups",
-    "at": 6.9
+    "at": 9.8
   },
   {
     "title": "Live update",
-    "at": 35.6
+    "at": 38.6
+  },
+  {
+    "title": "Zoom: + and −, or Ctrl/Cmd and the wheel",
+    "at": 74.6
+  },
+  {
+    "title": "Pan: drag, or the arrow keys",
+    "at": 91.2
+  },
+  {
+    "title": "Fit and 100%",
+    "at": 99.6
+  },
+  {
+    "title": "Save as PNG or PDF",
+    "at": 107.1
   }
 ]

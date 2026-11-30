@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Checking who runs a flow's steps",
+    "at": 0
+  },
+  {
+    "title": "Check Permissions…: pick the environment",
+    "at": 12.4
+  },
+  {
+    "title": "The page: runs as, needs, checked",
+    "at": 30.9
+  },
+  {
+    "title": "The findings, and how to fix them",
+    "at": 38.8
+  },
+  {
+    "title": "Notes: what couldn't be checked, and why",
+    "at": 48.2
+  },
+  {
+    "title": "Plan and the Release panel show the findings too",
+    "at": 65.1
+  },
+  {
+    "title": "flows.warnings: permission, securedColumn, permissionUser",
+    "at": 89.2
+  }
+]

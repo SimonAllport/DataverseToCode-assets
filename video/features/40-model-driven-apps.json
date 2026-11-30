@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Model-driven apps",
+    "at": 0
+  },
+  {
+    "title": "New Model-Driven App…: a name and its tables, a page for each",
+    "at": 12
+  },
+  {
+    "title": "The App Designer: Navigation, the app, Properties; + Add page",
+    "at": 39.5
+  },
+  {
+    "title": "Move pages: drag, or Alt+Up and Alt+Down",
+    "at": 71.4
+  },
+  {
+    "title": "Forms, views, charts and processes ticked per table; All",
+    "at": 81
+  },
+  {
+    "title": "Undo in the designer; each change is an ordinary edit to the file",
+    "at": 91.5
+  },
+  {
+    "title": "Add to App… on a table",
+    "at": 106.1
+  },
+  {
+    "title": "Pull brings the solution's own apps into schema/apps/",
+    "at": 123.5
+  },
+  {
+    "title": "Plan in plain words; roles asked about on their own at push",
+    "at": 133.1
+  },
+  {
+    "title": "Releases carry apps; release check warns about parts outside the project's solution",
+    "at": 151.2
+  },
+  {
+    "title": "Compare and drift report app changes",
+    "at": 158.1
+  }
+]

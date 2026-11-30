@@ -1,0 +1,46 @@
+[
+  {
+    "title": "Environment variables in cloud flows",
+    "at": 0
+  },
+  {
+    "title": "Hardcoded URLs and keys are warnings",
+    "at": 13.4
+  },
+  {
+    "title": "The designer's cards show them too",
+    "at": 31.5
+  },
+  {
+    "title": "Make Environment Variable…: a URL into a String",
+    "at": 47.4
+  },
+  {
+    "title": "A key into a Secret: its Key Vault reference",
+    "at": 93
+  },
+  {
+    "title": "The Get step, with its data hidden in run history",
+    "at": 132.2
+  },
+  {
+    "title": "Use an existing variable for another step",
+    "at": 145.9
+  },
+  {
+    "title": "New Environment Variable… with nothing to move",
+    "at": 171.3
+  },
+  {
+    "title": "Each environment's value",
+    "at": 195.2
+  },
+  {
+    "title": "Plan and push the variables",
+    "at": 212.7
+  },
+  {
+    "title": "flows.warnings: hardcodedValue, hardcodedSecret, unknownEnvVar",
+    "at": 247.8
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "title": "Cloud flows",
+    "at": 0
+  },
+  {
+    "title": "New Cloud Flow…: a name and what starts it",
+    "at": 12.2
+  },
+  {
+    "title": "The file: CloudFlow, state, connection references, triggers, actions and keep",
+    "at": 48.3
+  },
+  {
+    "title": "Add a step: the picker, with every connector in the catalogue",
+    "at": 66.5
+  },
+  {
+    "title": "Choose Connection… on the card",
+    "at": 89.7
+  },
+  {
+    "title": "The details panel: parameters, settings, run after; dynamic content",
+    "at": 104.8
+  },
+  {
+    "title": "Choices that load from the connector",
+    "at": 129.5
+  },
+  {
+    "title": "Undo and Redo in the designer",
+    "at": 153.5
+  },
+  {
+    "title": "A manual trigger's inputs: rows, Add an input…",
+    "at": 168.1
+  },
+  {
+    "title": "Pull brings the solution's flows into schema/flows",
+    "at": 211.1
+  },
+  {
+    "title": "Validate in the Problems view",
+    "at": 235.4
+  },
+  {
+    "title": "Push to Dev: the plan in words, Turn on or Leave off",
+    "at": 258.7
+  },
+  {
+    "title": "Changed in Power Automate: Pull or Push Anyway",
+    "at": 298.6
+  },
+  {
+    "title": "Turn On and Turn Off without pushing",
+    "at": 342.5
+  },
+  {
+    "title": "flows.warnings in dataverse.yaml",
+    "at": 362.3
+  },
+  {
+    "title": "Releases carry flows; flows from a terminal",
+    "at": 379.1
+  }
+]

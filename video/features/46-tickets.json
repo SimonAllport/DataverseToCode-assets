@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Tickets (Jira and Azure DevOps)",
+    "at": 0
+  },
+  {
+    "title": "Connect Tracker…: Jira or Azure DevOps, and its address",
+    "at": 12.7
+  },
+  {
+    "title": "Sign in to Jira: your email and an API token",
+    "at": 35.4
+  },
+  {
+    "title": "The project, the acceptance criteria, pushes with no ticket",
+    "at": 55.9
+  },
+  {
+    "title": "Check Tracker Connection",
+    "at": 82.7
+  },
+  {
+    "title": "Start on Ticket…: your open tickets and the unassigned ones",
+    "at": 95.2
+  },
+  {
+    "title": "Push for tickets: which tickets, and a note",
+    "at": 120.2
+  },
+  {
+    "title": "The Tickets view, and Show Tickets on an item",
+    "at": 162
+  },
+  {
+    "title": "Release by ticket: one comment per ticket per release",
+    "at": 187.6
+  },
+  {
+    "title": "From a pipeline: a tag that names the tickets",
+    "at": 232.8
+  }
+]
