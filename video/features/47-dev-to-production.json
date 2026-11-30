@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Where a change goes: dev, GitHub, test, production",
+    "at": 0
+  },
+  {
+    "title": "A sign-in for the pipeline: an app registration",
+    "at": 45.6
+  },
+  {
+    "title": "Let it into each environment: an application user",
+    "at": 89.1
+  },
+  {
+    "title": "GitHub environments, secrets and the approver",
+    "at": 113.6
+  },
+  {
+    "title": "Protect main",
+    "at": 186.2
+  },
+  {
+    "title": "Start a branch",
+    "at": 222.5
+  },
+  {
+    "title": "Add Priority, then Plan and Push to Dev",
+    "at": 240.2
+  },
+  {
+    "title": "Docs and tests, then commit and publish the branch",
+    "at": 283.1
+  },
+  {
+    "title": "Open a pull request, and read its check",
+    "at": 334.2
+  },
+  {
+    "title": "Review and merge",
+    "at": 411.2
+  },
+  {
+    "title": "Pull the latest from GitHub, and check it against dev",
+    "at": 431.8
+  },
+  {
+    "title": "Tag v1.1, and push the tag",
+    "at": 465.1
+  },
+  {
+    "title": "The release: build, then test",
+    "at": 494.6
+  },
+  {
+    "title": "Approve, and release to production",
+    "at": 531.8
+  }
+]
