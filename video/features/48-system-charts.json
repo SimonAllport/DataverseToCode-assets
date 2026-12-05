@@ -1,0 +1,34 @@
+[
+  {
+    "title": "System charts",
+    "at": 0
+  },
+  {
+    "title": "The Charts node under each table",
+    "at": 15.6
+  },
+  {
+    "title": "New System Chart…: its name, type, what it groups by and what it shows",
+    "at": 33.6
+  },
+  {
+    "title": "The Chart Designer: change the type, add a value, split by, and the preview",
+    "at": 72.5
+  },
+  {
+    "title": "Undo takes a change back",
+    "at": 117.9
+  },
+  {
+    "title": "Save as System Chart… on a query's chart, and what it leaves out",
+    "at": 134.4
+  },
+  {
+    "title": "Plan: \"Create the chart…\"",
+    "at": 183.6
+  },
+  {
+    "title": "Push: the charts made in dev",
+    "at": 201.2
+  }
+]

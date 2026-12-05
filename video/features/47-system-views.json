@@ -1,0 +1,34 @@
+[
+  {
+    "title": "System views",
+    "at": 0
+  },
+  {
+    "title": "The Views node under each table",
+    "at": 15.1
+  },
+  {
+    "title": "New System View…: its name, type and columns",
+    "at": 31.2
+  },
+  {
+    "title": "The View Designer: drag a column, resize it, and a filter in DQL with completion and a preview",
+    "at": 66.1
+  },
+  {
+    "title": "Undo takes a change back",
+    "at": 107.3
+  },
+  {
+    "title": "Make System View… on a DQL query, and what can't carry over",
+    "at": 124.2
+  },
+  {
+    "title": "Plan: \"Create the public view…\"",
+    "at": 170.2
+  },
+  {
+    "title": "Push: the views made in dev",
+    "at": 187.2
+  }
+]
