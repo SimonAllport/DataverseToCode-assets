@@ -9,22 +9,26 @@
   },
   {
     "title": "Live update",
-    "at": 38.6
+    "at": 38.2
   },
   {
     "title": "Zoom: + and −, or Ctrl/Cmd and the wheel",
-    "at": 74.6
+    "at": 69.3
   },
   {
     "title": "Pan: drag, or the arrow keys",
-    "at": 91.2
+    "at": 85.9
   },
   {
     "title": "Fit and 100%",
-    "at": 99.6
+    "at": 94.3
   },
   {
     "title": "Save as PNG or PDF",
-    "at": 107.1
+    "at": 101.8
+  },
+  {
+    "title": "Straight from an environment, without pulling",
+    "at": 122.7
   }
 ]
