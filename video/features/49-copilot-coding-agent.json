@@ -1,0 +1,54 @@
+[
+  {
+    "title": "What the coding agent does",
+    "at": 0
+  },
+  {
+    "title": "Set Up GitHub Pipelines…",
+    "at": 43.7
+  },
+  {
+    "title": "Set Up Copilot Coding Agent (GitHub)…",
+    "at": 95.9
+  },
+  {
+    "title": "What it made, and where to see it",
+    "at": 163.3
+  },
+  {
+    "title": "Write a good issue",
+    "at": 272.5
+  },
+  {
+    "title": "Assign it to Copilot",
+    "at": 296.4
+  },
+  {
+    "title": "Its session: setup steps, then validate, plan, docs and test",
+    "at": 344.8
+  },
+  {
+    "title": "Its pull request: the plan, and Files changed",
+    "at": 369.2
+  },
+  {
+    "title": "Approve workflows to run",
+    "at": 423.8
+  },
+  {
+    "title": "Push the change to dev from VS Code",
+    "at": 500
+  },
+  {
+    "title": "Re-run the check, Ready for review, merge",
+    "at": 537.6
+  },
+  {
+    "title": "Release…: whole solution, managed",
+    "at": 632.7
+  },
+  {
+    "title": "The release run: build from dev, import into test",
+    "at": 662.7
+  }
+]
