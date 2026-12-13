@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Check Environment",
+    "at": 0
+  },
+  {
+    "title": "Check Environment… on an environment's right-click",
+    "at": 11.4
+  },
+  {
+    "title": "The report: a line per check, green, amber or red",
+    "at": 25.7
+  },
+  {
+    "title": "A line that lists things opens to show them",
+    "at": 41.2
+  },
+  {
+    "title": "Copy as Markdown, for a ticket or a chat",
+    "at": 57
+  },
+  {
+    "title": "Fix a red line, then Refresh",
+    "at": 72.1
+  },
+  {
+    "title": "Outside development: unmanaged changes over managed solutions",
+    "at": 86.1
+  },
+  {
+    "title": "From a terminal: dvschema check-env",
+    "at": 110.1
+  }
+]

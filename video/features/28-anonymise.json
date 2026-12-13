@@ -9,26 +9,26 @@
   },
   {
     "title": "Per column keep, fake or blank (lookups keep or blank); Use the default",
-    "at": 36.5
+    "at": 37
   },
   {
     "title": "Detection rules",
-    "at": 63.6
+    "at": 65
   },
   {
     "title": "Fakes keep format; consistent via .dataverse/anonymise.salt",
-    "at": 76.8
+    "at": 78.3
   },
   {
     "title": "Results header \"Live data from dev · anonymised\"",
-    "at": 111.9
+    "at": 114.1
   },
   {
     "title": "Charts and copies stay anonymised",
-    "at": 132.9
+    "at": 135.4
   },
   {
     "title": "anonymise: block in dataverse.yaml",
-    "at": 151.1
+    "at": 153.6
   }
 ]

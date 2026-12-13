@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Security roles",
+    "at": 0
+  },
+  {
+    "title": "Pull writes each role to schema/roles/; the Security roles group lists them",
+    "at": 10.8
+  },
+  {
+    "title": "The privilege grid",
+    "at": 29.8
+  },
+  {
+    "title": "Plan says a role's change in plain words",
+    "at": 39.8
+  },
+  {
+    "title": "Push changes only what the file lists, and never deletes a role",
+    "at": 67
+  },
+  {
+    "title": "Compare Roles…: the files and an environment, or two environments",
+    "at": 84
+  },
+  {
+    "title": "Every role in an environment, under Connections",
+    "at": 108.7
+  },
+  {
+    "title": "Try Form as Role…: a save the role can't make is refused",
+    "at": 123.1
+  },
+  {
+    "title": "Tests run as a role with as:",
+    "at": 171.2
+  }
+]

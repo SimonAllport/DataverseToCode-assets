@@ -9,38 +9,38 @@
   },
   {
     "title": "Look around the environment",
-    "at": 37.7
+    "at": 37.5
   },
   {
     "title": "Your schema as files: the Table Designer",
-    "at": 63.8
+    "at": 63.6
   },
   {
     "title": "Forms, business rules and scripts",
-    "at": 92.9
+    "at": 92.4
   },
   {
     "title": "Try Form and tests",
-    "at": 133.5
+    "at": 133
   },
   {
     "title": "Plan and push to dev",
-    "at": 159.9
+    "at": 159
   },
   {
     "title": "Working together: claims and changes",
-    "at": 186.9
+    "at": 185.4
   },
   {
     "title": "Query your data with DQL, and chart it",
-    "at": 196.2
+    "at": 194.7
   },
   {
     "title": "Procedures, views, APIs and schedules",
-    "at": 218.3
+    "at": 216
   },
   {
     "title": "Release to test and production",
-    "at": 231.2
+    "at": 228.4
   }
 ]

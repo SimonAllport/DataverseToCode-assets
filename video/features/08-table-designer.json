@@ -9,46 +9,46 @@
   },
   {
     "title": "Columns grid: blue dot for existing, green for new, padlock for locked",
-    "at": 26.4
+    "at": 27.2
   },
   {
     "title": "Details pane for every type: formats, lengths, defaults, security, search, sort, autonumber, cascade, choice options and colours, formula",
-    "at": 36.8
+    "at": 37.7
   },
   {
     "title": "Alternate keys",
-    "at": 79
+    "at": 80.1
   },
   {
     "title": "Status reasons section",
-    "at": 87.7
+    "at": 89
   },
   {
     "title": "+ Add column; ✕ remove (file only)",
-    "at": 100.1
+    "at": 101.5
   },
   {
     "title": "Problems on their row",
-    "at": 123.2
+    "at": 125.1
   },
   {
     "title": "Undo, save and Git work as usual",
-    "at": 133.7
+    "at": 135.6
   },
   {
     "title": "Column types: text, multiline, autonumber, whole number, bigint, decimal, float, currency, date, datetime, yes/no, choice, choices, lookup, customer, multi-table lookup, file, image, formula, calculated, rollup",
-    "at": 164.6
+    "at": 164.4
   },
   {
     "title": "Global choice file",
-    "at": 202.2
+    "at": 205
   },
   {
     "title": "Option values are permanent",
-    "at": 218.1
+    "at": 221.2
   },
   {
     "title": "Plan warnings on irreversible changes",
-    "at": 241.8
+    "at": 247.3
   }
 ]

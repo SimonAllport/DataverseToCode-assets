@@ -1,0 +1,34 @@
+[
+  {
+    "title": "Try App",
+    "at": 0
+  },
+  {
+    "title": "Try App on an app file, and the rows it starts with",
+    "at": 11.9
+  },
+  {
+    "title": "The navigation, and a table's default view",
+    "at": 38.1
+  },
+  {
+    "title": "Sort, search, and open a row's form",
+    "at": 45
+  },
+  {
+    "title": "Lookups and subgrids open the related record; ← Back walks back",
+    "at": 65.9
+  },
+  {
+    "title": "+ New on a subgrid; one set of offline rows",
+    "at": 85.3
+  },
+  {
+    "title": "Record Journey writes an app test",
+    "at": 111.2
+  },
+  {
+    "title": "The app test plays back offline",
+    "at": 139.5
+  }
+]

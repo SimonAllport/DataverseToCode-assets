@@ -9,34 +9,34 @@
   },
   {
     "title": "Prefix checked against the environment's publishers",
-    "at": 35.5
+    "at": 35.8
   },
   {
     "title": "Create a publisher (dev only)",
-    "at": 45.4
+    "at": 46.1
   },
   {
     "title": "Pick an existing solution, which sets the prefix and groups tables by solution",
-    "at": 56.5
+    "at": 57.7
   },
   {
     "title": "Pull its tables now",
-    "at": 68.2
+    "at": 69.3
   },
   {
     "title": "CI choice",
-    "at": 75.1
+    "at": 76.4
   },
   {
     "title": "Claims choice",
-    "at": 81.3
+    "at": 82.6
   },
   {
     "title": "Team snippet library",
-    "at": 88.7
+    "at": 90.1
   },
   {
     "title": "Project layout tour (dataverse.yaml, dataverse.local.yaml, schema/tables, choices, forms, rules, webresources, seed, apis, .github/workflows)",
-    "at": 119
+    "at": 120.7
   }
 ]

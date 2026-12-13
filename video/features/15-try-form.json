@@ -9,30 +9,30 @@
   },
   {
     "title": "Event log shows skipped and not-simulated rules and Dql.* calls with their results",
-    "at": 45.8
+    "at": 47
   },
   {
     "title": "Load from seed; load pulled data (\"Using anonymised data\")",
-    "at": 68.2
+    "at": 69.9
   },
   {
     "title": "Copy as test",
-    "at": 122.3
+    "at": 125
   },
   {
     "title": "Save offline changes",
-    "at": 145
+    "at": 151.1
   },
   {
     "title": "Reloads when a file is saved, keeping edits",
-    "at": 157.5
+    "at": 164.7
   },
   {
     "title": "Sizes and theme",
-    "at": 180.6
+    "at": 192.6
   },
   {
     "title": "Needs a trusted workspace",
-    "at": 201.3
+    "at": 215.1
   }
 ]

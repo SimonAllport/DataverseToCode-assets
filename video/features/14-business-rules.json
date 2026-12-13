@@ -9,26 +9,26 @@
   },
   {
     "title": "THEN actions: required, show/hide, lock/unlock, set value or copy, default, error message",
-    "at": 183
+    "at": 61.9
   },
   {
     "title": "+ else if / + else, reorder, ✕",
-    "at": 197.4
+    "at": 77.5
   },
   {
     "title": "Live flowchart",
-    "at": 207.4
+    "at": 87.5
   },
   {
     "title": "Scope; active or draft",
-    "at": 214.7
+    "at": 94.5
   },
   {
     "title": "Unsupported logic is kept",
-    "at": 254.5
+    "at": 133.5
   },
   {
     "title": "Push never deletes rules or touches managed ones",
-    "at": 267.5
+    "at": 147
   }
 ]
